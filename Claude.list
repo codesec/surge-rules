@@ -25,7 +25,23 @@ DOMAIN-KEYWORD,sift
 # 客服 / 第三方 widget
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
-DOMAIN,cdn.usefathom.com
+DOMAIN-SUFFIX,usefathom.com
+
+# 人机验证
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN,challenges.cloudflare.com
+
+# KYC 身份及年龄核验
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,yoti.com
+
+# Anthropic 官方服务 IP
+IP-CIDR,153.61.224.0/22,no-resolve
+
+# 客服及应用
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,intercomassets.com
+DOMAIN-SUFFIX,intercom-messenger.com
 
 # IP 段 / ASN 兜底
 IP-CIDR,160.79.104.0/21,no-resolve
